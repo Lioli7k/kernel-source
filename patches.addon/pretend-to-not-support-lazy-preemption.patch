@@ -1,0 +1,24 @@
+From caa7532ef47023440c945fc7cec75ce36516c876 Mon Sep 17 00:00:00 2001
+From: Alexey Kolos <lioli7k@gmail.com>
+Date: Fri, 15 May 2026 06:04:39 +0300
+Subject: [PATCH] pretend to not support lazy preemption
+Patch-mainline: Never, testing only.
+References: Nothing
+
+Acked-by: Mr. Fake <fake-email@suse.de>
+---
+ arch/x86/Kconfig | 1 -
+ 1 file changed, 1 deletion(-)
+
+diff --git a/arch/x86/Kconfig b/arch/x86/Kconfig
+index fe106da41ae58..713ea7b2365b5 100644
+--- a/arch/x86/Kconfig
++++ b/arch/x86/Kconfig
+@@ -96,7 +96,6 @@ config X86
+ 	select ARCH_HAS_NMI_SAFE_THIS_CPU_OPS
+ 	select ARCH_HAS_NON_OVERLAPPING_ADDRESS_SPACE
+ 	select ARCH_HAS_PMEM_API		if X86_64
+-	select ARCH_HAS_PREEMPT_LAZY
+ 	select ARCH_HAS_PTDUMP
+ 	select ARCH_HAS_PTE_SPECIAL
+ 	select ARCH_HAS_HW_PTE_YOUNG
